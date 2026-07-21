@@ -1,0 +1,13 @@
+[0.032s] Invoking command in '/home/shreyas/ros2_ws/build/motor_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/shreyas/ros2_ws/build/motor_controller -- -j8 -l8
+[0.208s] [ 50%] [32mBuilding CXX object CMakeFiles/joint_listener.dir/src/joint_listener.cpp.o[0m
+[3.986s] [01m[K/home/shreyas/ros2_ws/src/motor_controller/src/joint_listener.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char**)[m[K’:
+[3.987s] [01m[K/home/shreyas/ros2_ws/src/motor_controller/src/joint_listener.cpp:33:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+[3.987s]    33 | return 0
+[3.987s]       |         [01;31m[K^[m[K
+[3.987s]       |         [32m[K;[m[K
+[3.988s]    34 | [32m[K}[m[K
+[3.988s]       | [32m[K~[m[K        
+[6.491s] gmake[2]: *** [CMakeFiles/joint_listener.dir/build.make:79: CMakeFiles/joint_listener.dir/src/joint_listener.cpp.o] Error 1
+[6.492s] gmake[1]: *** [CMakeFiles/Makefile2:153: CMakeFiles/joint_listener.dir/all] Error 2
+[6.492s] gmake: *** [Makefile:146: all] Error 2
+[6.499s] Invoked command in '/home/shreyas/ros2_ws/build/motor_controller' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/shreyas/ros2_ws/build/motor_controller -- -j8 -l8

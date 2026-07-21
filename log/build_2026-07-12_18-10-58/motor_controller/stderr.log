@@ -1,0 +1,28 @@
+[31mCMake Error at CMakeLists.txt:39 (target_link_libraries):
+  Target "add_two_ints_server" links to:
+
+    example_interfaces::example_interfaces
+
+  but the target was not found.  Possible reasons include:
+
+    * There is a typo in the target name.
+    * A find_package call is missing for an IMPORTED target.
+    * An ALIAS target is missing.
+
+
+[0m
+[31mCMake Error at CMakeLists.txt:47 (target_link_libraries):
+  Target "add_two_ints_client" links to:
+
+    example_interfaces::example_interfaces
+
+  but the target was not found.  Possible reasons include:
+
+    * There is a typo in the target name.
+    * A find_package call is missing for an IMPORTED target.
+    * An ALIAS target is missing.
+
+
+[0m
+[0mCMake Generate step failed.  Build files cannot be regenerated correctly.[0m
+gmake: *** [Makefile:390: cmake_check_build_system] Error 1

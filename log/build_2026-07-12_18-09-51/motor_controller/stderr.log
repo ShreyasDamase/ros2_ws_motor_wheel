@@ -1,0 +1,8 @@
+[01m[K/home/shreyas/ros2_ws/src/motor_controller/src/add_two_ints_server.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char**)[m[K’:
+[01m[K/home/shreyas/ros2_ws/src/motor_controller/src/add_two_ints_server.cpp:10:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kretunr[m[K’ was not declared in this scope
+   10 |     [01;31m[Kretunr[m[K 0 ;
+      |     [01;31m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/add_two_ints_server.dir/build.make:79: CMakeFiles/add_two_ints_server.dir/src/add_two_ints_server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:226: CMakeFiles/add_two_ints_server.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake: *** [Makefile:146: all] Error 2

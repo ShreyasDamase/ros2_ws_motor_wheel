@@ -1,0 +1,32 @@
+[ 40%] Built target joint_monitor
+[ 40%] Built target joint_listener
+[ 50%] [32mBuilding CXX object CMakeFiles/parameter_demo.dir/src/parameter_demo.cpp.o[0m
+[ 60%] [1m[32mLinking CXX executable parameter_demo[0m
+[ 60%] Built target parameter_demo
+[ 80%] Built target add_two_ints_server
+[100%] Built target add_two_ints_client
+-- Install configuration: ""
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/lib/motor_controller/joint_listener
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/lib/motor_controller/joint_monitor
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/lib/motor_controller/add_two_ints_server
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/lib/motor_controller/add_two_ints_client
+-- Installing: /home/shreyas/ros2_ws/install/motor_controller/lib/motor_controller/parameter_demo
+-- Set non-toolchain portion of runtime path of "/home/shreyas/ros2_ws/install/motor_controller/lib/motor_controller/parameter_demo" to ""
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/launch
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/launch/demo.launch.py
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/ament_index/resource_index/package_run_dependencies/motor_controller
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/ament_index/resource_index/parent_prefix_path/motor_controller
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/environment/ament_prefix_path.sh
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/environment/path.sh
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/environment/path.dsv
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/local_setup.bash
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/local_setup.fish
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/local_setup.sh
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/local_setup.zsh
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/local_setup.dsv
+-- Installing: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/package.dsv
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/ament_index/resource_index/packages/motor_controller
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/cmake/motor_controllerConfig.cmake
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/cmake/motor_controllerConfig-version.cmake
+-- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/package.xml

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/shreyas/ros2_ws/build/motor_description/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

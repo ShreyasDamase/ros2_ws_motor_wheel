@@ -1,0 +1,12 @@
+[0.063s] Invoking command in '/home/shreyas/ros2_ws/build/motor_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/shreyas/ros2_ws/build/motor_controller -- -j8 -l8
+[0.464s] [ 25%] Built target joint_listener
+[0.478s] [ 50%] Built target joint_monitor
+[0.594s] [ 62%] [32mBuilding CXX object CMakeFiles/add_two_ints_client.dir/src/add_two_ints_client.cpp.o[0m
+[1.673s] [01m[K/home/shreyas/ros2_ws/src/motor_controller/src/add_two_ints_client.cpp:2:10:[m[K [01;31m[Kfatal error: [m[Kexample_interfaces/srv/add_two_ints.hpp: No such file or directory
+[1.673s]     2 | #include [01;31m[K<example_interfaces/srv/add_two_ints.hpp>[m[K
+[1.674s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.674s] compilation terminated.
+[1.690s] gmake[2]: *** [CMakeFiles/add_two_ints_client.dir/build.make:79: CMakeFiles/add_two_ints_client.dir/src/add_two_ints_client.cpp.o] Error 1
+[1.691s] gmake[1]: *** [CMakeFiles/Makefile2:258: CMakeFiles/add_two_ints_client.dir/all] Error 2
+[1.692s] gmake: *** [Makefile:146: all] Error 2
+[1.699s] Invoked command in '/home/shreyas/ros2_ws/build/motor_controller' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/shreyas/ros2_ws/build/motor_controller -- -j8 -l8

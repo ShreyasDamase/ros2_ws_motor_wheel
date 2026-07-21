@@ -1,0 +1,32 @@
+[0.025s] Invoking command in '/home/shreyas/ros2_ws/build/motor_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/shreyas/ros2_ws/build/motor_controller -- -j8 -l8
+[0.143s] [ 25%] Built target joint_monitor
+[0.156s] [ 75%] Built target joint_listener
+[0.156s] [ 62%] Built target add_two_ints_client
+[0.159s] [ 87%] [32mBuilding CXX object CMakeFiles/add_two_ints_server.dir/src/add_two_ints_server.cpp.o[0m
+[7.413s] [100%] [1m[32mLinking CXX executable add_two_ints_server[0m
+[7.656s] [100%] Built target add_two_ints_server
+[7.683s] Invoked command in '/home/shreyas/ros2_ws/build/motor_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/shreyas/ros2_ws/build/motor_controller -- -j8 -l8
+[7.685s] Invoking command in '/home/shreyas/ros2_ws/build/motor_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/shreyas/ros2_ws/build/motor_controller
+[7.708s] -- Install configuration: ""
+[7.709s] -- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/lib/motor_controller/joint_listener
+[7.709s] -- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/lib/motor_controller/joint_monitor
+[7.711s] -- Installing: /home/shreyas/ros2_ws/install/motor_controller/lib/motor_controller/add_two_ints_server
+[7.714s] -- Set non-toolchain portion of runtime path of "/home/shreyas/ros2_ws/install/motor_controller/lib/motor_controller/add_two_ints_server" to ""
+[7.714s] -- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/lib/motor_controller/add_two_ints_client
+[7.715s] -- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/ament_index/resource_index/package_run_dependencies/motor_controller
+[7.715s] -- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/ament_index/resource_index/parent_prefix_path/motor_controller
+[7.715s] -- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/environment/ament_prefix_path.sh
+[7.716s] -- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/environment/ament_prefix_path.dsv
+[7.716s] -- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/environment/path.sh
+[7.716s] -- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/environment/path.dsv
+[7.717s] -- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/local_setup.bash
+[7.717s] -- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/local_setup.fish
+[7.718s] -- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/local_setup.sh
+[7.718s] -- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/local_setup.zsh
+[7.718s] -- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/local_setup.dsv
+[7.719s] -- Installing: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/package.dsv
+[7.719s] -- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/ament_index/resource_index/packages/motor_controller
+[7.719s] -- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/cmake/motor_controllerConfig.cmake
+[7.720s] -- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/cmake/motor_controllerConfig-version.cmake
+[7.720s] -- Up-to-date: /home/shreyas/ros2_ws/install/motor_controller/share/motor_controller/package.xml
+[7.724s] Invoked command in '/home/shreyas/ros2_ws/build/motor_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/shreyas/ros2_ws/build/motor_controller

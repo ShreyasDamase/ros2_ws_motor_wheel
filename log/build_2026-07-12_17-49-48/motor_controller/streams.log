@@ -1,0 +1,42 @@
+[0.028s] Invoking command in '/home/shreyas/ros2_ws/build/motor_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/shreyas/ros2_ws/build/motor_controller -- -j8 -l8
+[0.089s] -- Found ament_cmake: 2.8.7 (/opt/ros/lyrical/share/ament_cmake/cmake)
+[0.455s] -- Found rclcpp: 32.0.0 (/opt/ros/lyrical/share/rclcpp/cmake)
+[0.510s] -- Found rosidl_generator_c: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_c/cmake)
+[0.519s] -- Found rosidl_generator_cpp: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_cpp/cmake)
+[0.540s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.562s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.647s] -- Found rmw_implementation_cmake: 7.10.1 (/opt/ros/lyrical/share/rmw_implementation_cmake/cmake)
+[0.649s] -- Found rmw_fastrtps_cpp: 9.4.8 (/opt/ros/lyrical/share/rmw_fastrtps_cpp/cmake)
+[0.683s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.778s] -- Found sensor_msgs: 5.9.2 (/opt/ros/lyrical/share/sensor_msgs/cmake)
+[0.865s] -- Found example_interfaces: 0.14.1 (/opt/ros/lyrical/share/example_interfaces/cmake)
+[0.940s] -- Found ament_lint_auto: 0.20.6 (/opt/ros/lyrical/share/ament_lint_auto/cmake)
+[1.107s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.107s] -- Configured cppcheck include dirs: 
+[1.108s] -- Configured cppcheck exclude dirs and/or files: 
+[1.109s] -- Added test 'lint_cmake' to check CMake code style
+[1.110s] -- Added test 'uncrustify' to check C / C++ code style
+[1.111s] -- Configured uncrustify additional arguments: 
+[1.113s] -- Added test 'xmllint' to check XML markup files
+[1.113s] -- Configuring done (1.0s)
+[1.171s] -- Generating done (0.1s)
+[1.229s] -- Build files have been written to: /home/shreyas/ros2_ws/build/motor_controller
+[1.302s] [ 12%] [32mBuilding CXX object CMakeFiles/add_two_ints_server.dir/src/add_two_ints_server.cpp.o[0m
+[1.322s] [ 37%] Built target joint_listener
+[1.325s] [ 75%] [32mBuilding CXX object CMakeFiles/add_two_ints_client.dir/src/add_two_ints_client.cpp.o[0m
+[1.325s] [ 75%] Built target joint_monitor
+[1.796s] [01m[K/home/shreyas/ros2_ws/src/motor_controller/src/add_two_ints_server.cpp:2:10:[m[K [01;31m[Kfatal error: [m[Kexample_interfaces/srv/add_two_ints.hpp: No such file or directory
+[1.796s]     2 | #include [01;31m[K<example_interfaces/srv/add_two_ints.hpp>[m[K
+[1.796s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.796s] compilation terminated.
+[1.804s] gmake[2]: *** [CMakeFiles/add_two_ints_server.dir/build.make:79: CMakeFiles/add_two_ints_server.dir/src/add_two_ints_server.cpp.o] Error 1
+[1.805s] gmake[1]: *** [CMakeFiles/Makefile2:226: CMakeFiles/add_two_ints_server.dir/all] Error 2
+[1.805s] gmake[1]: *** Waiting for unfinished jobs....
+[1.822s] [01m[K/home/shreyas/ros2_ws/src/motor_controller/src/add_two_ints_client.cpp:2:10:[m[K [01;31m[Kfatal error: [m[Kexample_interfaces/srv/add_two_ints.hpp: No such file or directory
+[1.823s]     2 | #include [01;31m[K<example_interfaces/srv/add_two_ints.hpp>[m[K
+[1.823s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.823s] compilation terminated.
+[1.833s] gmake[2]: *** [CMakeFiles/add_two_ints_client.dir/build.make:79: CMakeFiles/add_two_ints_client.dir/src/add_two_ints_client.cpp.o] Error 1
+[1.833s] gmake[1]: *** [CMakeFiles/Makefile2:258: CMakeFiles/add_two_ints_client.dir/all] Error 2
+[1.833s] gmake: *** [Makefile:146: all] Error 2
+[1.838s] Invoked command in '/home/shreyas/ros2_ws/build/motor_controller' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/shreyas/ros2_ws/build/motor_controller -- -j8 -l8

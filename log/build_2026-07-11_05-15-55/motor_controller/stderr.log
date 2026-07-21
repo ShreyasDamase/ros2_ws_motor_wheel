@@ -1,0 +1,13 @@
+[31mCMake Error at CMakeLists.txt:35 (install):
+  Syntax error in cmake code at
+
+    /home/shreyas/ros2_ws/src/motor_controller/CMakeLists.txt:37
+
+  when parsing string
+
+    lib/${{PROJECT_NAME}}
+
+  Invalid character ('{') in a variable name: ''
+
+[0m
+gmake: *** [Makefile:267: cmake_check_build_system] Error 1

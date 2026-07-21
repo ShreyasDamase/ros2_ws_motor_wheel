@@ -1,0 +1,50 @@
+[0.026s] Invoking command in '/home/shreyas/ros2_ws/build/motor_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/shreyas/ros2_ws/build/motor_controller -- -j8 -l8
+[0.075s] -- Found ament_cmake: 2.8.7 (/opt/ros/lyrical/share/ament_cmake/cmake)
+[0.433s] -- Found rclcpp: 32.0.0 (/opt/ros/lyrical/share/rclcpp/cmake)
+[0.474s] -- Found rosidl_generator_c: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_c/cmake)
+[0.480s] -- Found rosidl_generator_cpp: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_cpp/cmake)
+[0.491s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.504s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.586s] -- Found rmw_implementation_cmake: 7.10.1 (/opt/ros/lyrical/share/rmw_implementation_cmake/cmake)
+[0.588s] -- Found rmw_fastrtps_cpp: 9.4.8 (/opt/ros/lyrical/share/rmw_fastrtps_cpp/cmake)
+[0.624s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.715s] -- Found sensor_msgs: 5.9.2 (/opt/ros/lyrical/share/sensor_msgs/cmake)
+[0.791s] -- Found ament_lint_auto: 0.20.6 (/opt/ros/lyrical/share/ament_lint_auto/cmake)
+[0.964s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.964s] -- Configured cppcheck include dirs: 
+[0.965s] -- Configured cppcheck exclude dirs and/or files: 
+[0.965s] -- Added test 'lint_cmake' to check CMake code style
+[0.966s] -- Added test 'uncrustify' to check C / C++ code style
+[0.967s] -- Configured uncrustify additional arguments: 
+[0.967s] -- Added test 'xmllint' to check XML markup files
+[0.968s] -- Configuring done (0.9s)
+[1.007s] [31mCMake Error at CMakeLists.txt:39 (target_link_libraries):
+[1.007s]   Target "add_two_ints_server" links to:
+[1.008s] 
+[1.008s]     example_interfaces::example_interfaces
+[1.008s] 
+[1.008s]   but the target was not found.  Possible reasons include:
+[1.008s] 
+[1.008s]     * There is a typo in the target name.
+[1.009s]     * A find_package call is missing for an IMPORTED target.
+[1.009s]     * An ALIAS target is missing.
+[1.009s] 
+[1.009s] 
+[1.009s] [0m
+[1.010s] [31mCMake Error at CMakeLists.txt:47 (target_link_libraries):
+[1.010s]   Target "add_two_ints_client" links to:
+[1.010s] 
+[1.010s]     example_interfaces::example_interfaces
+[1.010s] 
+[1.011s]   but the target was not found.  Possible reasons include:
+[1.011s] 
+[1.011s]     * There is a typo in the target name.
+[1.011s]     * A find_package call is missing for an IMPORTED target.
+[1.011s]     * An ALIAS target is missing.
+[1.012s] 
+[1.012s] 
+[1.012s] [0m
+[1.013s] -- Generating done (0.0s)
+[1.013s] [0mCMake Generate step failed.  Build files cannot be regenerated correctly.[0m
+[1.020s] gmake: *** [Makefile:390: cmake_check_build_system] Error 1
+[1.024s] Invoked command in '/home/shreyas/ros2_ws/build/motor_controller' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/shreyas/ros2_ws/build/motor_controller -- -j8 -l8
